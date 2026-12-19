@@ -1,10 +1,10 @@
 module github.com/adreasnow/keys
 
-go 1.25.5
+go 1.26
 
 require (
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 	github.com/zalando/go-keyring v0.2.8
 )
 
