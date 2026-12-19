@@ -10,7 +10,7 @@ require (
 
 require (
 	github.com/bitfield/gotestdox v0.2.2 // indirect
-	github.com/ctrf-io/go-ctrf-json-reporter v0.0.15 // indirect
+	github.com/ctrf-io/go-ctrf-json-reporter v0.4.0 // indirect
 	github.com/danieljoos/wincred v1.2.3 // indirect
 	github.com/dnephin/pflag v1.0.7 // indirect
 	github.com/fatih/color v1.18.0 // indirect
