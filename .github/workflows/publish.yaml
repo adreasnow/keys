@@ -24,7 +24,7 @@ jobs:
             go.sum
 
       - name: Run Golang-CI Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
 
   test:
     name: Run Tests
